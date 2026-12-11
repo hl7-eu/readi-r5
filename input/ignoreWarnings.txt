@@ -1,0 +1,11 @@
+== Suppressed Messages ==
+# Add warning and/or information messages here after you've confirmed that they aren't really a problem
+# (And include comments like this justifying why)
+# See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
+
+
+
+
+
+# No OIDs are assigned to the artifacts of this guide during its development (draft, FMM 0).
+The resource % could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
