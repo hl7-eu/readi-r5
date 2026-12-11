@@ -4,6 +4,7 @@ Title: "Group Combination Method"
 Description: "How the characteristics of the Group are combined (e.g. all of, any of) to determine membership. It pre-adopts the FHIR R6 Group.combinationMethod element, not available in FHIR R5."
 Context: Group
 * insert SetFmmAndStatusRule (0, draft)
+* insert ReadiExtensionUrl(group-combinationMethod)
 * . ^isModifier = true
 * . ^isModifierReason = "In FHIR R5 all the characteristics of a Group must be true for an entity to be a member of the group; a combination method other than all-of (e.g. any-of) changes this meaning."
 * value[x] only code
@@ -21,6 +22,7 @@ Title: "Group Characteristic Description"
 Description: "A natural language description of a Group characteristic (e.g. the text of an eligibility criterion). It pre-adopts the FHIR R6 Group.characteristic.description element."
 Context: Group.characteristic
 * insert SetFmmAndStatusRule (0, draft)
+* insert ReadiExtensionUrl(group-characteristic-description)
 * value[x] only markdown
 * valueMarkdown 1..
 * valueMarkdown ^requirements = "USDM: EligibilityCriterionItem.text; ExpectedResponse.description"
@@ -31,6 +33,7 @@ Title: "Group Characteristic Relative Time"
 Description: "The time when the characteristic applies, relative to a reference event (e.g. at enrollment in the study)."
 Context: Group.characteristic
 * insert SetFmmAndStatusRule (0, draft)
+* insert ReadiExtensionUrl(group-characteristic-relativeTime)
 * extension contains
     contextCode 1..1 and
     offsetRange 0..1
@@ -47,6 +50,7 @@ Title: "Group Characteristic Duration"
 Description: "Length of time in which the characteristic is met. It pre-adopts the FHIR R6 Group.characteristic.durationDuration element."
 Context: Group.characteristic
 * insert SetFmmAndStatusRule (0, draft)
+* insert ReadiExtensionUrl(group-characteristic-duration)
 * value[x] only Duration
 * valueDuration 1..
 * valueDuration ^requirements = "USDM: ExpectedResponse.durationUntilTiming"

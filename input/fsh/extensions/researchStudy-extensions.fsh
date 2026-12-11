@@ -7,6 +7,7 @@ Description: "Estimated number of participants to be enrolled in the comparison 
 //R4Context: ResearchStudy.arm
 Context: ResearchStudy.comparisonGroup
 * insert SetFmmAndStatusRule (0, draft)
+* insert ReadiExtensionUrl(researchStudy-arm-targetNumber)
 * value[x] only unsignedInt
 * valueUnsignedInt 1..
 * valueUnsignedInt ^requirements = "USDM: studyCohort.plannedEnrollmentNumber"
@@ -20,6 +21,7 @@ Description: "Reference to the Group holding the eligibility criteria that apply
 //R4Context: ResearchStudy.arm
 Context: ResearchStudy.comparisonGroup
 * insert SetFmmAndStatusRule (0, draft)
+* insert ReadiExtensionUrl(researchStudy-arm-eligibility)
 * value[x] only Reference(GroupReadi)
 * valueReference 1..
 * valueReference ^requirements = "USDM: StudyCohort.to-be-specified"
